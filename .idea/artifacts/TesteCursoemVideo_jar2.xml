@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="TesteCursoemVideo:jar2">
+    <output-path>$PROJECT_DIR$/out/artifacts/TesteCursoemVideo_jar2</output-path>
+    <root id="archive" name="TesteCursoemVideo.jar">
+      <element id="module-output" name="TesteCursoemVideo" />
+    </root>
+  </artifact>
+</component>
